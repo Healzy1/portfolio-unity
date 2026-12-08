@@ -9,7 +9,7 @@ window.PORTFOLIO_DATA = {
     name: "Ícaro Reis",
     handle: "@Healzy1",
     role: "Desenvolvedor Unity · C# e Aplicações Interativas",
-    metaLine: "Graduando em Sistemas de Informação (fase de TCC) · Remoto",
+    metaLine: "Graduando em Sistemas de Informação · Remoto",
     tagline:
       "Desenvolvimento de jogos e aplicações interativas 2D/3D em Unity (2022 LTS e Unity 6) com C#, foco em organização de código, interfaces claras e documentação prática.",
     githubUsername: "Healzy1",
@@ -17,7 +17,7 @@ window.PORTFOLIO_DATA = {
     linkedinUrl: "https://www.linkedin.com/in/%C3%ADcaro-reis-1b8311269/",
     email: "icaroreis2004@gmail.com",
     bioParagraphs: [
-      "Sou graduando em Sistemas de Informação (em fase de TCC) e venho direcionando meus estudos e projetos práticos para programação em C# na Unity — construindo mecânicas de gameplay, interfaces em uGUI/TextMeshPro, integração de áudio/animações e sistemas interativos.",
+      "Sou graduando em Sistemas de Informação e venho direcionando meus estudos e projetos práticos para programação em C# na Unity — construindo mecânicas de gameplay, interfaces em uGUI/TextMeshPro, integração de áudio/animações e sistemas interativos.",
       "Gosto de manter projetos organizados, versionados com clareza e bem documentados. Além do meu protótipo de TCC voltado para acessibilidade visual, desenvolvi um MVP 2D em uma semana para uma disciplina de Empreendedorismo e co-ministrei um curso de extensão de Unity na UNEMAT com 7 roteiros práticos.",
     ],
   },
