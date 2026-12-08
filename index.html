@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ícaro Reis — Desenvolvedor Unity · C#</title>
+  <meta
+    name="description"
+    content="Portfólio de Ícaro Reis (@Healzy1) — Graduando em Sistemas de Informação e Desenvolvedor Unity (C#, jogos e aplicações interativas 2D/3D)."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#tcc">Pular para os projetos</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#topo">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span id="brand-name">Ícaro Reis</span>
+        <span class="brand-tag" id="brand-handle">@Healzy1</span>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#tcc">TCC</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#ferramentas">Ferramentas</a>
+        <a href="#contato" class="nav-cta">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- HERO (CLEAN EDITORIAL, NO CHECKLIST CARD) -->
+    <section class="hero">
+      <div class="container hero-single">
+        <p class="hero-meta" id="hero-meta"></p>
+        <h1 class="hero-title" id="hero-title">Ícaro Reis</h1>
+        <p class="hero-role" id="hero-role"></p>
+        <p class="hero-tagline" id="hero-tagline"></p>
+        <div class="hero-actions" id="hero-actions"></div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section section-alt">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-label-col">
+            <span class="eyebrow">Sobre</span>
+            <h2>Quem sou e como trabalho</h2>
+          </div>
+          <div class="about-bio" id="about-bio"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TCC FEATURED -->
+    <section id="tcc" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" id="tcc-badge"></span>
+          <h2 id="tcc-title"></h2>
+          <p class="section-subtitle" id="tcc-subtitle"></p>
+          <div class="spec-row" id="tcc-specs"></div>
+        </div>
+
+        <div class="callouts-grid">
+          <div class="callout-card callout-role">
+            <span class="callout-label">Escopo &amp; Papel</span>
+            <p id="tcc-role-note"></p>
+          </div>
+          <div class="callout-card callout-challenge">
+            <span class="callout-label">Desafio Técnico Resolvido</span>
+            <p id="tcc-challenge"></p>
+          </div>
+        </div>
+
+        <!-- GALLERY + CODE -->
+        <div class="showcase-panel">
+          <div class="showcase-toolbar">
+            <div class="condition-pills" id="tcc-view-pills" role="tablist" aria-label="Capturas do protótipo"></div>
+          </div>
+
+          <div class="stage-wrapper">
+            <button
+              type="button"
+              class="stage-button"
+              id="tcc-stage-btn"
+              aria-label="Ampliar captura em tela cheia"
+            >
+              <img id="tcc-stage-img" src="" alt="" />
+              <span class="stage-zoom-hint">Clique para ampliar</span>
+            </button>
+            <div class="stage-caption-bar">
+              <div>
+                <span class="caption-tag" id="tcc-caption-tag"></span>
+                <p id="tcc-caption-text"></p>
+              </div>
+              <div class="stage-arrows">
+                <button type="button" class="icon-btn" id="btn-prev-view" aria-label="Captura anterior">←</button>
+                <button type="button" class="icon-btn" id="btn-next-view" aria-label="Próxima captura">→</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="thumb-strip" id="tcc-thumb-strip" aria-label="Miniaturas das capturas"></div>
+
+          <div class="tcc-details-grid">
+            <div class="detail-box">
+              <h3>O que foi implementado</h3>
+              <ul class="bullet-list" id="tcc-highlights"></ul>
+              <div class="action-row" id="tcc-links"></div>
+            </div>
+
+            <div class="detail-box code-box">
+              <div class="code-box-head">
+                <h3>Trechos do código</h3>
+                <div class="code-tabs" id="tcc-code-tabs" role="tablist"></div>
+              </div>
+              <div class="code-meta-bar">
+                <span class="code-lang" id="tcc-code-lang"></span>
+                <button type="button" class="copy-mini-btn" id="btn-copy-code">Copiar</button>
+              </div>
+              <pre class="code-pre"><code id="tcc-code-content"></code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OTHER PROJECTS -->
+    <section id="projetos" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Outros Projetos</span>
+          <h2>Experiências em Unity 6 &amp; C#</h2>
+          <p class="section-subtitle">
+            Projetos práticos desenvolvidos em contexto acadêmico e de extensão, com papel técnico e créditos claramente documentados.
+          </p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS / TOOLS (CLEAN TAGS, NOT A CHECKLIST) -->
+    <section id="ferramentas" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Stack &amp; Ferramentas</span>
+          <h2>Tecnologias que utilizo no dia a dia</h2>
+        </div>
+
+        <div class="skills-clean" id="skills-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CALM, DIRECT CONTACT FOOTER -->
+  <footer id="contato" class="site-footer">
+    <div class="container">
+      <div class="contact-layout">
+        <div>
+          <span class="eyebrow">Contato</span>
+          <h2>Fale comigo</h2>
+          <p class="footer-note">
+            Aberto a oportunidades como Desenvolvedor Unity Júnior (C# e aplicações interativas) ou conversas técnicas sobre os projetos.
+          </p>
+        </div>
+        <div class="contact-cards" id="contact-cards"></div>
+      </div>
+
+      <div class="footer-bottom">
+        <span id="footer-copy"></span>
+        <span>Publicado via GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Visualização ampliada">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fechar visualização">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
