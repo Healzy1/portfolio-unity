@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ícaro Reis — Desenvolvedor Unity · C#</title>
   <meta
+    id="meta-description"
     name="description"
     content="Portfólio de Ícaro Reis (@Healzy1) — Graduando em Sistemas de Informação e Desenvolvedor Unity (C#, jogos e aplicações interativas 2D/3D)."
   />
@@ -14,10 +15,10 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
-  <a class="skip-link" href="#tcc">Pular para os projetos</a>
+  <a class="skip-link" id="skip-link" href="#projetos">Pular para os projetos</a>
 
   <header class="site-header">
     <div class="container header-inner">
@@ -26,43 +27,66 @@
         <span id="brand-name">Ícaro Reis</span>
         <span class="brand-tag" id="brand-handle">@Healzy1</span>
       </a>
-      <nav class="nav" aria-label="Navegação principal">
-        <a href="#sobre">Sobre</a>
-        <a href="#tcc">TCC</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#ferramentas">Ferramentas</a>
-        <a href="#contato" class="nav-cta">Contato</a>
+
+      <nav class="nav" id="main-nav" aria-label="Navegação principal">
+        <a href="#sobre" id="nav-about">Sobre</a>
+        <a href="#projetos" id="nav-projects">Projetos</a>
+        <a href="#tcc" id="nav-tcc">TCC</a>
+        <a href="#ferramentas" id="nav-tools">Ferramentas</a>
+        <a href="#contato" id="nav-contact" class="nav-cta">Contato</a>
       </nav>
+
+      <div class="lang-switch" id="lang-switch" role="group" aria-label="Selecionar idioma">
+        <button type="button" class="lang-btn" id="btn-lang-pt" data-lang="pt-BR" aria-pressed="true" title="Português (Brasil)">PT</button>
+        <button type="button" class="lang-btn" id="btn-lang-en" data-lang="en" aria-pressed="false" title="English">EN</button>
+      </div>
     </div>
   </header>
 
   <main id="topo">
-    <!-- HERO (CLEAN EDITORIAL, NO CHECKLIST CARD) -->
+    <!-- HERO -->
     <section class="hero">
-      <div class="container hero-single">
-        <p class="hero-meta" id="hero-meta"></p>
-        <h1 class="hero-title" id="hero-title">Ícaro Reis</h1>
-        <p class="hero-role" id="hero-role"></p>
-        <p class="hero-tagline" id="hero-tagline"></p>
-        <div class="hero-actions" id="hero-actions"></div>
+      <div class="container">
+        <div class="hero-single">
+          <p class="hero-meta" id="hero-meta"></p>
+          <h1 class="hero-title" id="hero-title">Ícaro Reis</h1>
+          <p class="hero-role" id="hero-role"></p>
+          <p class="hero-tagline" id="hero-tagline"></p>
+          <div class="hero-actions" id="hero-actions"></div>
+        </div>
+
+        <nav class="hero-index" id="hero-index" aria-label="Projetos em destaque"></nav>
       </div>
     </section>
 
-    <!-- SOBRE -->
+    <!-- ABOUT -->
     <section id="sobre" class="section section-alt">
       <div class="container">
         <div class="about-layout">
           <div class="about-label-col">
-            <span class="eyebrow">Sobre</span>
-            <h2>Quem sou e como trabalho</h2>
+            <span class="eyebrow" id="about-eyebrow">Sobre</span>
+            <h2 id="about-heading">Quem sou e como trabalho</h2>
           </div>
           <div class="about-bio" id="about-bio"></div>
         </div>
       </div>
     </section>
 
-    <!-- TCC FEATURED -->
-    <section id="tcc" class="section">
+    <!-- GAMEPLAY PROJECTS (1. FPS PARKOUR & GRAPPLING, 2. AURAWARE 2D) -->
+    <section id="projetos" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" id="projects-eyebrow">Projetos de Gameplay</span>
+          <h2 id="projects-heading">Projetos práticos em Unity 6 &amp; C#</h2>
+          <p class="section-subtitle" id="projects-subtitle"></p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- FEATURED THESIS SHOWCASE (3. VISUAL ACCESSIBILITY PROTOTYPE) -->
+    <section id="tcc" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow" id="tcc-badge"></span>
@@ -73,11 +97,11 @@
 
         <div class="callouts-grid">
           <div class="callout-card callout-role">
-            <span class="callout-label">Escopo &amp; Papel</span>
+            <span class="callout-label" id="tcc-role-label">Escopo &amp; Papel</span>
             <p id="tcc-role-note"></p>
           </div>
           <div class="callout-card callout-challenge">
-            <span class="callout-label">Desafio Técnico Resolvido</span>
+            <span class="callout-label" id="tcc-challenge-label">Desafio Técnico Resolvido</span>
             <p id="tcc-challenge"></p>
           </div>
         </div>
@@ -96,7 +120,7 @@
               aria-label="Ampliar captura em tela cheia"
             >
               <img id="tcc-stage-img" src="" alt="" />
-              <span class="stage-zoom-hint">Clique para ampliar</span>
+              <span class="stage-zoom-hint" id="tcc-zoom-hint">Clique para ampliar</span>
             </button>
             <div class="stage-caption-bar">
               <div>
@@ -114,14 +138,14 @@
 
           <div class="tcc-details-grid">
             <div class="detail-box">
-              <h3>O que foi implementado</h3>
+              <h3 id="tcc-implemented-heading">O que foi implementado</h3>
               <ul class="bullet-list" id="tcc-highlights"></ul>
               <div class="action-row" id="tcc-links"></div>
             </div>
 
             <div class="detail-box code-box">
               <div class="code-box-head">
-                <h3>Trechos do código</h3>
+                <h3 id="tcc-code-heading">Trechos do código</h3>
                 <div class="code-tabs" id="tcc-code-tabs" role="tablist"></div>
               </div>
               <div class="code-meta-bar">
@@ -135,27 +159,12 @@
       </div>
     </section>
 
-    <!-- OTHER PROJECTS -->
-    <section id="projetos" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Outros Projetos</span>
-          <h2>Experiências em Unity 6 &amp; C#</h2>
-          <p class="section-subtitle">
-            Projetos práticos desenvolvidos em contexto acadêmico e de extensão, com papel técnico e créditos claramente documentados.
-          </p>
-        </div>
-
-        <div class="projects-grid" id="projects-grid"></div>
-      </div>
-    </section>
-
-    <!-- SKILLS / TOOLS (CLEAN TAGS, NOT A CHECKLIST) -->
+    <!-- SKILLS / TOOLS -->
     <section id="ferramentas" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Stack &amp; Ferramentas</span>
-          <h2>Tecnologias que utilizo no dia a dia</h2>
+          <span class="eyebrow" id="skills-eyebrow">Stack &amp; Ferramentas</span>
+          <h2 id="skills-heading">Tecnologias que utilizo no dia a dia</h2>
         </div>
 
         <div class="skills-clean" id="skills-grid"></div>
@@ -163,23 +172,21 @@
     </section>
   </main>
 
-  <!-- CALM, DIRECT CONTACT FOOTER -->
+  <!-- CONTACT FOOTER -->
   <footer id="contato" class="site-footer">
     <div class="container">
       <div class="contact-layout">
         <div>
-          <span class="eyebrow">Contato</span>
-          <h2>Fale comigo</h2>
-          <p class="footer-note">
-            Aberto a oportunidades como Desenvolvedor Unity Júnior (C# e aplicações interativas).
-          </p>
+          <span class="eyebrow" id="contact-eyebrow">Contato</span>
+          <h2 id="contact-heading">Fale comigo</h2>
+          <p class="footer-note" id="contact-note"></p>
         </div>
         <div class="contact-cards" id="contact-cards"></div>
       </div>
 
       <div class="footer-bottom">
         <span id="footer-copy"></span>
-        <span>Publicado via GitHub Pages</span>
+        <span id="footer-hosted">Publicado via GitHub Pages</span>
       </div>
     </div>
   </footer>
@@ -193,7 +200,8 @@
     </figure>
   </div>
 
-  <script src="projects.js"></script>
-  <script src="app.js"></script>
+  <script src="projects.js?v=3"></script>
+  <script src="i18n.js?v=3"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>
